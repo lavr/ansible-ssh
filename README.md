@@ -13,13 +13,13 @@ The tool reads your Ansible inventory (via `ansible-inventory` CLI) and builds t
 ## Installation
 
 ```bash
-pip install ansible-ssh
+pip install git+https://github.com/lavr/ansible-ssh.git
 ```
 
 or with [pipx](https://pipx.pypa.io/):
 
 ```bash
-pipx install ansible-ssh
+pipx install git+https://github.com/lavr/ansible-ssh.git
 ```
 
 **Prerequisite:** Ansible CLI tools (`ansible`, `ansible-inventory`, `ansible-config`) must be available in your `$PATH`. The tool calls them as subprocesses but does **not** require Ansible as a Python dependency.
