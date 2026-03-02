@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ansible-ssh"
+version = "0.1.0"
+description = "SSH into hosts using connection details from Ansible inventory"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = [
+    "pyyaml",
+    "jinja2",
+]
+
+[project.scripts]
+ansible-ssh = "ansible_ssh.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.urls]
+Homepage = "https://github.com/lavr/ansible-ssh"
+Issues = "https://github.com/lavr/ansible-ssh/issues"
